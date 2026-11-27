@@ -1,0 +1,17 @@
+# More Info Repair
+
+[English](README.md) · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · **Polski**
+
+More Info Repair to mod kliencki do Barotraumy, który oznacza uszkodzone urządzenia ikonami kół zębatych. Strzałki przy krawędzi ekranu wskazują uszkodzone urządzenia poza ekranem.
+
+- Znaczniki poza ekranem i wymóg widoczności są domyślnie włączone. Obie opcje można zmienić w ustawieniach moda.
+- Przycisk na HUD-zie włącza i wyłącza znaczniki. Gdy są ukryte, przytrzymaj lewy Alt, aby wyświetlić je tymczasowo. Możesz przypisać inny klawisz.
+- Możesz przesunąć pasek narzędzi i ustawić wyświetlanie znaczników tylko wtedy, gdy postać znajduje się wewnątrz okrętu podwodnego.
+
+## Instalacja
+
+1. Zainstaluj [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) i ustaw opcję `Are C# mods allowed` na `Enabled`.
+2. Zasubskrybuj mod w Warsztacie Steam lub skopiuj `CSharp`, `Localization`, `filelist.xml` i `ModConfig.xml` z tego repozytorium do `Barotrauma/LocalMods/More Info Repair`.
+3. Włącz More Info Repair na liście modów w grze.
+
+[More Info Repair w Warsztacie Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)

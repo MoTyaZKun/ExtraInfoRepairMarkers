@@ -1,0 +1,17 @@
+# More Info Repair
+
+**English** · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
+
+More Info Repair is a client-side Barotrauma mod that marks damaged equipment with gear icons. Arrows at the edge of the screen point toward damaged devices outside the view.
+
+- Off-screen markers and the line-of-sight requirement are enabled by default. You can change both in the mod settings.
+- Use the HUD button to toggle the markers. When they are hidden, hold Left Alt to show them temporarily. You can rebind this key.
+- You can move the toolbar and set the markers to appear only while your character is inside a submarine.
+
+## Installation
+
+1. Install [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) and set `Are C# mods allowed` to `Enabled` in its settings.
+2. Subscribe on Steam Workshop, or copy `CSharp`, `Localization`, `filelist.xml`, `ModConfig.xml` from this repository into `Barotrauma/LocalMods/More Info Repair`.
+3. Enable More Info Repair in the game's mod list.
+
+[More Info Repair on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
