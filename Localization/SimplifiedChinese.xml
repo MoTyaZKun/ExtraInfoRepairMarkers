@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Simplified Chinese" nowhitespace="true" translatedname="简体中文">
+  <MoreInfoRepair.Hud.Enabled>维修标记 · 开启</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>维修标记 · 隐藏</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>维修模组已禁用</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>临时显示</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>拖动工具栏</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>切换维修标记。按住设定的快捷键可临时显示标记。</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>维修标记设置</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>拖动维修标记按钮。右键单击或按 Esc 取消。</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>维修标记</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>启用维修模组</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>启用维修标记和快捷键。</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>仅显示视线内的设备</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>角色与设备之间没有障碍物时才显示标记。</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>仅在潜艇内显示</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>角色离开潜艇时隐藏模组标记。</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>屏幕外标记</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>在屏幕边缘显示齿轮和箭头，指向受损设备。</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>按住以显示</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>单击后按下新的快捷键，按 Esc 取消。</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>请按一个键…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.Move>移动工具栏</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>重置位置</MoreInfoRepair.Panel.Reset>
+</infotexts>

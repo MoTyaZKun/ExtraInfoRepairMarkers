@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <MoreInfoRepair.Hud.Enabled>Ремонт · Вкл</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Ремонт · Выкл</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Мод выключен</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Временно</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Перетащите</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Переключить метки ремонта. Удерживайте назначенную клавишу, чтобы показать их временно.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Настройки меток ремонта</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Перетащите кнопку меток ремонта. Для отмены нажмите Esc или правую кнопку мыши.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Метки ремонта</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Включить мод</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Включить метки ремонта и горячую клавишу.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>В прямой видимости</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Показывать метку, если между персонажем и устройством нет препятствий.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Только на подлодке</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Скрывать метки мода, когда персонаж находится вне подлодки.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Метки за краем экрана</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Показывать у края экрана шестерёнку со стрелкой в сторону повреждённого устройства.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Клавиша</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Удерживайте клавишу для показа меток. Нажмите кнопку, чтобы переназначить её. Esc отменяет выбор.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Нажмите клавишу…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.Move>Переместить</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Сброс позиции</MoreInfoRepair.Panel.Reset>
+</infotexts>

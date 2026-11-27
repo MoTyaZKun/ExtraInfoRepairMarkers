@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Brazilian Portuguese" nowhitespace="false" translatedname="Português brasileiro">
+  <MoreInfoRepair.Hud.Enabled>Reparo · Sim</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Reparo · Não</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Mod desativado</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Temporário</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Arraste</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Alterna a exibição dos marcadores de reparo. Mantenha a tecla configurada pressionada para exibi-los temporariamente.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Configurações dos marcadores de reparo</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Arraste o botão dos marcadores de reparo. Pressione Esc ou clique com o botão direito para cancelar.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Marcadores de reparo</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Ativar mod de reparo</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Ativa os marcadores de reparo e a tecla de atalho.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>Exigir linha de visão</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Exibe o marcador se não houver obstáculos entre seu personagem e o equipamento.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Só dentro do submarino</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Oculta os marcadores quando seu personagem está fora do submarino.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Marcadores fora da tela</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Exibe uma engrenagem com uma seta perto da borda da tela para indicar onde está o equipamento danificado.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Segure a tecla</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Mantenha a tecla pressionada para exibir os marcadores. Clique para alterar a tecla. Pressione Esc para cancelar.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Pressione uma tecla…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.Move>Mover barra</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Redefinir posição</MoreInfoRepair.Panel.Reset>
+</infotexts>

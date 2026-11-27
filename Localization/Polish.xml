@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Polish" nowhitespace="false" translatedname="Polski">
+  <MoreInfoRepair.Hud.Enabled>Naprawa · Wł.</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Naprawa · Wył.</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Mod wyłączony</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Chwilowo</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Przeciągnij</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Przełącza widoczność znaczników naprawy. Przytrzymaj przypisany klawisz, aby pokazać je na chwilę.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Ustawienia znaczników naprawy</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Przeciągnij przycisk znaczników naprawy. Naciśnij Esc lub kliknij prawym przyciskiem myszy, aby anulować.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Znaczniki naprawy</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Włącz mod naprawy</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Włącza znaczniki naprawy i ich skrót klawiszowy.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>Wymagaj widoczności</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Pokazuje znacznik, gdy między postacią a urządzeniem nie ma przeszkód.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Tylko wewnątrz okrętu</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Ukrywa znaczniki, gdy postać znajduje się poza okrętem podwodnym.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Znaczniki poza ekranem</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Wyświetla przy krawędzi ekranu koło zębate ze strzałką wskazującą uszkodzone urządzenie.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Przytrzymaj klawisz</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Przytrzymaj klawisz, aby wyświetlić znaczniki. Kliknij, aby zmienić przypisanie. Esc anuluje zmianę.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Naciśnij klawisz…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.Move>Przenieś pasek</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Resetuj pozycję</MoreInfoRepair.Panel.Reset>
+</infotexts>
