@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Barotrauma;
 using Barotrauma.Items.Components;
 using FarseerPhysics;
+using FarseerPhysics.Dynamics;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
@@ -11,13 +12,19 @@ namespace MoreInfoRepair
     internal sealed class RepairInfoRenderer
     {
         private const double DeviceRefreshSeconds = 0.5;
+        private const double VisibilityRefreshSeconds = 0.1;
         private static readonly Color RepairColor = new Color(255, 207, 94);
         private static readonly Color CriticalColor = new Color(255, 92, 78);
 
         private readonly RepairInfoSettings settings;
         private readonly List<Item> devices = new List<Item>();
+        private readonly Dictionary<Item, bool> visibility = new Dictionary<Item, bool>();
+        private readonly Predicate<Fixture> outsideOccluder;
 
         private Submarine cachedSubmarine;
+        private Character visibilityObserver;
+        private Submarine observerSubmarine;
+        private double nextVisibilityRefresh;
         private int cachedItemCount;
         private double nextRefresh;
         private bool reportedDrawError;
@@ -25,6 +32,7 @@ namespace MoreInfoRepair
         public RepairInfoRenderer(RepairInfoSettings settings)
         {
             this.settings = settings;
+            outsideOccluder = fixture => fixture.Body.UserData != cachedSubmarine && BlocksSight(fixture);
         }
 
         public void Draw(SpriteBatch spriteBatch, Character character, Camera camera)
@@ -36,7 +44,8 @@ namespace MoreInfoRepair
 
             Submarine submarine = character.Submarine;
             if (submarine == null && settings.OnlyOnSubmarine) { return; }
-            submarine ??= Submarine.MainSub;
+            submarine ??= Submarine.FindClosest(character.WorldPosition, ignoreOutposts: true, teamType: character.TeamID)
+                ?? Submarine.MainSub;
             if (submarine == null) { return; }
 
             try
@@ -45,6 +54,14 @@ namespace MoreInfoRepair
                 if (sprite == null || sprite.size.X <= 0f) { return; }
 
                 RefreshDevices(submarine);
+                if (settings.LineOfSightOnly && (Timing.TotalTime >= nextVisibilityRefresh ||
+                    visibilityObserver != character || observerSubmarine != character.Submarine))
+                {
+                    visibility.Clear();
+                    visibilityObserver = character;
+                    observerSubmarine = character.Submarine;
+                    nextVisibilityRefresh = Timing.TotalTime + VisibilityRefreshSeconds;
+                }
                 bool showOffscreen = settings.ShowOffscreenMarkers;
                 Rectangle viewport = new Rectangle(0, 0, GameMain.GraphicsWidth, GameMain.GraphicsHeight);
 
@@ -82,6 +99,9 @@ namespace MoreInfoRepair
         public void Reset()
         {
             devices.Clear();
+            visibility.Clear();
+            visibilityObserver = null;
+            observerSubmarine = null;
             cachedSubmarine = null;
             nextRefresh = 0;
         }
@@ -89,17 +109,17 @@ namespace MoreInfoRepair
         private void RefreshDevices(Submarine submarine)
         {
             double now = Timing.TotalTime;
-            int itemCount = Item.ItemList.Count;
+            int itemCount = Item.RepairableItems.Count;
             if (submarine == cachedSubmarine && itemCount == cachedItemCount && now < nextRefresh)
             {
                 return;
             }
 
             devices.Clear();
-            foreach (Item item in Item.ItemList)
+            if (submarine != cachedSubmarine) { visibility.Clear(); }
+            foreach (Item item in Item.RepairableItems)
             {
-                if (item.Submarine == submarine && !item.Removed && item.Repairables.Count > 0 &&
-                    IsSupportedDevice(item))
+                if (item.Submarine == submarine && !item.Removed)
                 {
                     devices.Add(item);
                 }
@@ -108,20 +128,6 @@ namespace MoreInfoRepair
             cachedSubmarine = submarine;
             cachedItemCount = itemCount;
             nextRefresh = now + DeviceRefreshSeconds;
-        }
-
-        private static bool IsSupportedDevice(Item item)
-        {
-            foreach (ItemComponent component in item.Components)
-            {
-                if (component is Pump or Deconstructor or Fabricator or Reactor or PowerTransfer or
-                    Engine or PowerContainer or Turret or Steering or MiniMap or Door or ItemContainer ||
-                    component.GetType().Name == "OxygenGenerator")
-                {
-                    return true;
-                }
-            }
-            return false;
         }
 
         private static bool TryGetSeverity(Item item, out float severity)
@@ -141,12 +147,24 @@ namespace MoreInfoRepair
             return threshold > 0f;
         }
 
-        private static bool HasLineOfSight(Character character, Item item)
+        private bool HasLineOfSight(Character character, Item item)
         {
-            Vector2 start = character.SimPosition;
-            Vector2 end = start + ConvertUnits.ToSimUnits(item.WorldPosition - character.WorldPosition);
-            var obstruction = Submarine.CheckVisibility(start, end);
-            return obstruction == null || ReferenceEquals(obstruction.UserData, item);
+            if (visibility.TryGetValue(item, out bool visible)) { return visible; }
+
+            Vector2 delta = ConvertUnits.ToSimUnits(item.WorldPosition - character.WorldPosition);
+            Vector2 end = item.SimPosition;
+            visible = character.Submarine == item.Submarine ||
+                Submarine.CheckVisibility(character.SimPosition, character.SimPosition + delta,
+                    blocksVisibilityPredicate: outsideOccluder) == null;
+            if (visible)
+            {
+                var hit = Submarine.CheckVisibility(end - delta, end, blocksVisibilityPredicate: BlocksSight);
+                visible = hit == null || ReferenceEquals(hit.UserData, item);
+            }
+            visibility[item] = visible;
+            return visible;
         }
+
+        private static bool BlocksSight(Fixture fixture) => fixture.Body.UserData is not Structure { CastShadow: false };
     }
 }
