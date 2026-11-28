@@ -5,19 +5,19 @@
   <MoreInfoRepair.Hud.Disabled>Mod disabled</MoreInfoRepair.Hud.Disabled>
   <MoreInfoRepair.Hud.Hotkey>Temporary</MoreInfoRepair.Hud.Hotkey>
   <MoreInfoRepair.Hud.Move>Drag to move</MoreInfoRepair.Hud.Move>
-  <MoreInfoRepair.Hud.ToggleTip>Toggle repair markers.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.ToggleTip>Toggle the mod's repair markers. The game shows its standard markers when the mod overlay is off.</MoreInfoRepair.Hud.ToggleTip>
   <MoreInfoRepair.Hud.SettingsTip>Repair marker settings</MoreInfoRepair.Hud.SettingsTip>
   <MoreInfoRepair.Hud.MoveTip>Drag the repair marker button. Right-click or press Esc to cancel.</MoreInfoRepair.Hud.MoveTip>
   <MoreInfoRepair.Panel.Title>Repair markers</MoreInfoRepair.Panel.Title>
   <MoreInfoRepair.Panel.Enable>Hotkey mode</MoreInfoRepair.Panel.Enable>
   <MoreInfoRepair.Panel.EnableTip>Show indicators only while the assigned key is held.</MoreInfoRepair.Panel.EnableTip>
   <MoreInfoRepair.Panel.LineOfSight>Require line of sight</MoreInfoRepair.Panel.LineOfSight>
-  <MoreInfoRepair.Panel.LineOfSightTip>Show a marker only when your character has a clear line of sight to the device.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.LineOfSightTip>Show a marker only when your character can see the device directly. Transparent glass does not block markers.</MoreInfoRepair.Panel.LineOfSightTip>
   <MoreInfoRepair.Panel.OnlySub>Only while on a submarine</MoreInfoRepair.Panel.OnlySub>
   <MoreInfoRepair.Panel.OnlySubTip>Hide the overlay when your character is outside a submarine.</MoreInfoRepair.Panel.OnlySubTip>
   <MoreInfoRepair.Panel.Offscreen>Off-screen markers</MoreInfoRepair.Panel.Offscreen>
   <MoreInfoRepair.Panel.OffscreenTip>Show a gear and arrow near the edge of the screen pointing to a damaged device.</MoreInfoRepair.Panel.OffscreenTip>
-  <MoreInfoRepair.Panel.Hotkey>Hold to show</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.Hotkey>Hotkey</MoreInfoRepair.Panel.Hotkey>
   <MoreInfoRepair.Panel.HotkeyTip>Click and press a new key. Esc cancels.</MoreInfoRepair.Panel.HotkeyTip>
   <MoreInfoRepair.Panel.PressKey>Press a key…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>Move toolbar</MoreInfoRepair.Panel.Move>

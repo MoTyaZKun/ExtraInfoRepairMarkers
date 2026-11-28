@@ -5,20 +5,20 @@
   <MoreInfoRepair.Hud.Disabled>Мод выключен</MoreInfoRepair.Hud.Disabled>
   <MoreInfoRepair.Hud.Hotkey>Временно</MoreInfoRepair.Hud.Hotkey>
   <MoreInfoRepair.Hud.Move>Перетащите</MoreInfoRepair.Hud.Move>
-  <MoreInfoRepair.Hud.ToggleTip>Переключить метки ремонта.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.ToggleTip>Переключить метки мода. Когда они выключены, игра показывает штатные метки ремонта.</MoreInfoRepair.Hud.ToggleTip>
   <MoreInfoRepair.Hud.SettingsTip>Настройки меток ремонта</MoreInfoRepair.Hud.SettingsTip>
   <MoreInfoRepair.Hud.MoveTip>Перетащите кнопку меток ремонта. Для отмены нажмите Esc или правую кнопку мыши.</MoreInfoRepair.Hud.MoveTip>
   <MoreInfoRepair.Panel.Title>Метки ремонта</MoreInfoRepair.Panel.Title>
   <MoreInfoRepair.Panel.Enable>Режим по клавише</MoreInfoRepair.Panel.Enable>
   <MoreInfoRepair.Panel.EnableTip>Показывать индикаторы только при удержании назначенной клавиши.</MoreInfoRepair.Panel.EnableTip>
   <MoreInfoRepair.Panel.LineOfSight>В прямой видимости</MoreInfoRepair.Panel.LineOfSight>
-  <MoreInfoRepair.Panel.LineOfSightTip>Показывать метку, если между персонажем и устройством нет препятствий.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.LineOfSightTip>Показывать метку, только если персонаж видит устройство напрямую. Прозрачное стекло не скрывает метку.</MoreInfoRepair.Panel.LineOfSightTip>
   <MoreInfoRepair.Panel.OnlySub>Только на подлодке</MoreInfoRepair.Panel.OnlySub>
   <MoreInfoRepair.Panel.OnlySubTip>Скрывать метки мода, когда персонаж находится вне подлодки.</MoreInfoRepair.Panel.OnlySubTip>
   <MoreInfoRepair.Panel.Offscreen>Метки за краем экрана</MoreInfoRepair.Panel.Offscreen>
   <MoreInfoRepair.Panel.OffscreenTip>Показывать у края экрана шестерёнку со стрелкой в сторону повреждённого устройства.</MoreInfoRepair.Panel.OffscreenTip>
   <MoreInfoRepair.Panel.Hotkey>Клавиша</MoreInfoRepair.Panel.Hotkey>
-  <MoreInfoRepair.Panel.HotkeyTip>Удерживайте клавишу для показа меток. Нажмите кнопку, чтобы переназначить её. Esc отменяет выбор.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.HotkeyTip>Нажмите кнопку и назначьте новую клавишу. Esc отменяет выбор.</MoreInfoRepair.Panel.HotkeyTip>
   <MoreInfoRepair.Panel.PressKey>Нажмите клавишу…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>Переместить</MoreInfoRepair.Panel.Move>
   <MoreInfoRepair.Panel.Reset>Сброс позиции</MoreInfoRepair.Panel.Reset>

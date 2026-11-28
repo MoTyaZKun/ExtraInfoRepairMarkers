@@ -4,8 +4,8 @@
 
 More Info Repair to mod kliencki do Barotraumy, który oznacza uszkodzone urządzenia ikonami kół zębatych. Strzałki przy krawędzi ekranu wskazują uszkodzone urządzenia poza ekranem.
 
-- Znaczniki poza ekranem i wymóg widoczności są domyślnie włączone. Obie opcje można zmienić w ustawieniach moda.
-- Przycisk na HUD-zie włącza i wyłącza znaczniki moda. W trybie klawisza skrótu widać je tylko podczas przytrzymywania przypisanego klawisza (domyślnie lewy Alt). Gdy nakładka moda jest wyłączona, gra wyświetla standardowe znaczniki naprawy.
+- Znaczniki poza ekranem i wymóg widoczności są domyślnie włączone. Obie opcje można zmienić w ustawieniach moda. Przezroczyste szyby nie zasłaniają znaczników moda.
+- Przycisk na HUD-zie włącza i wyłącza znaczniki moda. W trybie klawisza skrótu widać je tylko podczas przytrzymywania przypisanego klawisza (domyślnie lewy Alt). Gdy nakładka moda jest wyłączona, gra wyświetla standardowe znaczniki naprawy. Aby zmienić przypisanie, wybierz „Klawisz skrótu” w ustawieniach.
 - Przezroczystość zależy od odległości między postacią a urządzeniem. Znaczniki zanikają stopniowo między 500 a 1000 jednostek gry, niezależnie od ruchu kamery.
 - Możesz przesunąć pasek narzędzi i ustawić wyświetlanie znaczników tylko wtedy, gdy postać znajduje się wewnątrz okrętu podwodnego.
 

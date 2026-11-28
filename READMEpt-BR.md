@@ -4,8 +4,8 @@
 
 More Info Repair é um mod para o cliente do Barotrauma que marca equipamentos danificados com ícones de engrenagem. As setas na borda da tela apontam para equipamentos danificados que estão fora da área visível.
 
-- Os marcadores fora da tela e a exigência de linha de visão vêm ativados por padrão. Você pode alterar as duas opções nas configurações do mod.
-- Use o botão do HUD para ativar ou desativar os marcadores do mod. No modo por tecla, eles aparecem apenas enquanto você mantém pressionada a tecla configurada (Alt esquerdo por padrão). Quando a exibição do mod está desativada, o jogo mostra os marcadores originais.
+- Os marcadores fora da tela e a exigência de linha de visão vêm ativados por padrão. Você pode alterar as duas opções nas configurações do mod. O vidro transparente não oculta os marcadores do mod.
+- Use o botão do HUD para ativar ou desativar os marcadores do mod. No modo por tecla, eles aparecem apenas enquanto você mantém pressionada a tecla configurada (Alt esquerdo por padrão). Quando a exibição do mod está desativada, o jogo mostra os marcadores originais. Para trocar a tecla, selecione «Tecla de atalho» nas configurações.
 - A opacidade depende da distância entre o personagem e o equipamento. Os marcadores desaparecem gradualmente entre 500 e 1000 unidades do jogo, independentemente do movimento da câmera.
 - Você pode mover a barra de ferramentas e configurar os marcadores para aparecerem apenas enquanto seu personagem estiver dentro do submarino.
 

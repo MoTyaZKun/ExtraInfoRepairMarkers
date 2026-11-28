@@ -4,8 +4,8 @@
 
 More Info Repair is a client-side Barotrauma mod that marks damaged equipment with gear icons. Arrows at the edge of the screen point toward damaged devices outside the view.
 
-- Off-screen markers and the line-of-sight requirement are enabled by default. You can change both in the mod settings.
-- Use the HUD button to toggle the overlay. In Hotkey mode, mod markers appear only while you hold the assigned key (Left Alt by default). When the overlay is inactive, the game shows its standard repair markers.
+- Off-screen markers and the line-of-sight requirement are enabled by default. You can change both in the mod settings. Transparent glass does not block the mod's markers.
+- Use the HUD button to toggle the overlay. In Hotkey mode, mod markers appear only while you hold the assigned key (Left Alt by default). When the overlay is inactive, the game shows its standard repair markers. Select **Hotkey** in the settings to rebind it.
 - Marker opacity follows the distance from your character to the device. Markers fade between 500 and 1,000 game units, even when you pan the camera.
 - You can move the toolbar and set the markers to appear only while your character is inside a submarine.
 
