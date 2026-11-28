@@ -5,12 +5,12 @@
   <MoreInfoRepair.Hud.Disabled>Mod wyłączony</MoreInfoRepair.Hud.Disabled>
   <MoreInfoRepair.Hud.Hotkey>Chwilowo</MoreInfoRepair.Hud.Hotkey>
   <MoreInfoRepair.Hud.Move>Przeciągnij</MoreInfoRepair.Hud.Move>
-  <MoreInfoRepair.Hud.ToggleTip>Przełącza widoczność znaczników naprawy. Przytrzymaj przypisany klawisz, aby pokazać je na chwilę.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.ToggleTip>Przełącza widoczność znaczników naprawy.</MoreInfoRepair.Hud.ToggleTip>
   <MoreInfoRepair.Hud.SettingsTip>Ustawienia znaczników naprawy</MoreInfoRepair.Hud.SettingsTip>
   <MoreInfoRepair.Hud.MoveTip>Przeciągnij przycisk znaczników naprawy. Naciśnij Esc lub kliknij prawym przyciskiem myszy, aby anulować.</MoreInfoRepair.Hud.MoveTip>
   <MoreInfoRepair.Panel.Title>Znaczniki naprawy</MoreInfoRepair.Panel.Title>
-  <MoreInfoRepair.Panel.Enable>Włącz mod naprawy</MoreInfoRepair.Panel.Enable>
-  <MoreInfoRepair.Panel.EnableTip>Włącza znaczniki naprawy i ich skrót klawiszowy.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.Enable>Tryb klawisza skrótu</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Wyświetla wskaźniki tylko wtedy, gdy przytrzymujesz przypisany klawisz.</MoreInfoRepair.Panel.EnableTip>
   <MoreInfoRepair.Panel.LineOfSight>Wymagaj widoczności</MoreInfoRepair.Panel.LineOfSight>
   <MoreInfoRepair.Panel.LineOfSightTip>Pokazuje znacznik, gdy między postacią a urządzeniem nie ma przeszkód.</MoreInfoRepair.Panel.LineOfSightTip>
   <MoreInfoRepair.Panel.OnlySub>Tylko wewnątrz okrętu</MoreInfoRepair.Panel.OnlySub>

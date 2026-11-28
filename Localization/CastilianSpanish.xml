@@ -5,12 +5,12 @@
   <MoreInfoRepair.Hud.Disabled>Mod desactivado</MoreInfoRepair.Hud.Disabled>
   <MoreInfoRepair.Hud.Hotkey>Temporal</MoreInfoRepair.Hud.Hotkey>
   <MoreInfoRepair.Hud.Move>Arrastra</MoreInfoRepair.Hud.Move>
-  <MoreInfoRepair.Hud.ToggleTip>Alterna la visibilidad de los marcadores de reparación. Mantén pulsada la tecla asignada para mostrarlos temporalmente.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.ToggleTip>Alterna la visibilidad de los marcadores de reparación.</MoreInfoRepair.Hud.ToggleTip>
   <MoreInfoRepair.Hud.SettingsTip>Ajustes de los marcadores de reparación</MoreInfoRepair.Hud.SettingsTip>
   <MoreInfoRepair.Hud.MoveTip>Arrastra el botón de los marcadores de reparación. Pulsa Esc o haz clic derecho para cancelar.</MoreInfoRepair.Hud.MoveTip>
   <MoreInfoRepair.Panel.Title>Marcadores de reparación</MoreInfoRepair.Panel.Title>
-  <MoreInfoRepair.Panel.Enable>Activar mod de reparación</MoreInfoRepair.Panel.Enable>
-  <MoreInfoRepair.Panel.EnableTip>Activa los marcadores de reparación y su tecla de acceso rápido.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.Enable>Modo por tecla</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Muestra los indicadores solo mientras mantienes pulsada la tecla asignada.</MoreInfoRepair.Panel.EnableTip>
   <MoreInfoRepair.Panel.LineOfSight>Requerir línea de visión</MoreInfoRepair.Panel.LineOfSight>
   <MoreInfoRepair.Panel.LineOfSightTip>Muestra el marcador si no hay obstáculos entre tu personaje y el equipo.</MoreInfoRepair.Panel.LineOfSightTip>
   <MoreInfoRepair.Panel.OnlySub>Solo dentro del submarino</MoreInfoRepair.Panel.OnlySub>

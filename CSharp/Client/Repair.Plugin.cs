@@ -14,7 +14,6 @@ namespace MoreInfoRepair
         private static RepairInfoPlugin active;
 
         private Harmony harmony;
-        private RepairInfoSettings settings;
         private RepairInfoUI ui;
         private RepairInfoRenderer renderer;
 
@@ -26,7 +25,7 @@ namespace MoreInfoRepair
         {
             if (active != null) { return; }
 
-            settings = RepairInfoSettings.Load();
+            RepairInfoSettings settings = RepairInfoSettings.Load();
             ui = new RepairInfoUI(settings);
             renderer = new RepairInfoRenderer(settings);
             harmony = new Harmony("moreinforepair.repairinfo");
@@ -101,16 +100,12 @@ namespace MoreInfoRepair
                 Character character, Camera camera)
             {
                 RepairInfoPlugin plugin = active;
-                if (plugin?.settings.Enabled != true || character != Character.Controlled)
+                if (plugin == null || character != Character.Controlled || !plugin.ui.ShouldDrawMarkers)
                 {
                     return brokenItems;
                 }
 
-                if (plugin.ui.ShouldDrawMarkers)
-                {
-                    plugin.renderer.Draw(spriteBatch, character, camera);
-                }
-
+                plugin.renderer.Draw(spriteBatch, character, camera);
                 return NoBrokenItems;
             }
         }

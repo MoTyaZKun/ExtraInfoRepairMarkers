@@ -10,7 +10,7 @@ namespace MoreInfoRepair
 {
     internal sealed class RepairInfoSettings
     {
-        public bool Enabled { get; set; } = true;
+        public bool HotkeyMode { get; set; }
         public bool MarkersVisible { get; set; } = true;
         public bool LineOfSightOnly { get; set; } = true;
         public bool OnlyOnSubmarine { get; set; }
@@ -32,8 +32,11 @@ namespace MoreInfoRepair
                     throw new FormatException("Expected a MoreInfoRepair settings element.");
                 }
 
-                settings.Enabled = ReadBool(root, "modenabled", settings.Enabled);
-                settings.MarkersVisible = ReadBool(root, "markersvisible", settings.MarkersVisible);
+                bool legacyEnabled = ReadBool(root, "modenabled", true);
+                bool hasHotkeyMode = bool.TryParse((string)root.Attribute("hotkeymode"), out bool hotkeyMode);
+                settings.MarkersVisible = (hasHotkeyMode || legacyEnabled) &&
+                    ReadBool(root, "markersvisible", settings.MarkersVisible);
+                settings.HotkeyMode = hasHotkeyMode ? hotkeyMode : legacyEnabled && !settings.MarkersVisible;
                 settings.LineOfSightOnly = ReadBool(root, "honestmode", settings.LineOfSightOnly);
                 settings.OnlyOnSubmarine = ReadBool(root, "onlyonsubmarine", settings.OnlyOnSubmarine);
                 settings.ShowOffscreenMarkers = ReadBool(root, "showoffscreenmarkers", settings.ShowOffscreenMarkers);
@@ -69,7 +72,7 @@ namespace MoreInfoRepair
                 var root = new XElement("MoreInfoRepair",
                     new XAttribute("anchorx", ToolbarAnchor?.X ?? -1f),
                     new XAttribute("anchory", ToolbarAnchor?.Y ?? -1f),
-                    new XAttribute("modenabled", Enabled),
+                    new XAttribute("hotkeymode", HotkeyMode),
                     new XAttribute("markersvisible", MarkersVisible),
                     new XAttribute("honestmode", LineOfSightOnly),
                     new XAttribute("onlyonsubmarine", OnlyOnSubmarine),

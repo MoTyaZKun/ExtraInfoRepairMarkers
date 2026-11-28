@@ -13,6 +13,9 @@ namespace MoreInfoRepair
     {
         private const double DeviceRefreshSeconds = 0.5;
         private const double VisibilityRefreshSeconds = 0.1;
+        private const double InsideConfirmationSeconds = 0.15;
+        private const float MarkerMaxDistance = 1000f;
+        private const float MarkerAlpha = 0.9f;
         private static readonly Color RepairColor = new Color(255, 207, 94);
         private static readonly Color CriticalColor = new Color(255, 92, 78);
 
@@ -22,6 +25,9 @@ namespace MoreInfoRepair
         private readonly Predicate<Fixture> outsideOccluder;
 
         private Submarine cachedSubmarine;
+        private Character insideCharacter;
+        private Submarine insideSubmarine;
+        private double showInsideAfter;
         private Character visibilityObserver;
         private Submarine observerSubmarine;
         private double nextVisibilityRefresh;
@@ -43,7 +49,7 @@ namespace MoreInfoRepair
             }
 
             Submarine submarine = character.Submarine;
-            if (submarine == null && settings.OnlyOnSubmarine) { return; }
+            if (!CanDrawAtCharacterPosition(character, submarine)) { return; }
             submarine ??= Submarine.FindClosest(character.WorldPosition, ignoreOutposts: true, teamType: character.TeamID)
                 ?? Submarine.MainSub;
             if (submarine == null) { return; }
@@ -63,6 +69,7 @@ namespace MoreInfoRepair
                     nextVisibilityRefresh = Timing.TotalTime + VisibilityRefreshSeconds;
                 }
                 bool showOffscreen = settings.ShowOffscreenMarkers;
+                Vector2 observerPosition = character.WorldPosition;
                 Rectangle viewport = new Rectangle(0, 0, GameMain.GraphicsWidth, GameMain.GraphicsHeight);
 
                 foreach (Item item in devices)
@@ -79,11 +86,14 @@ namespace MoreInfoRepair
                         continue;
                     }
 
+                    float alpha = GetMarkerAlpha(Vector2.Distance(observerPosition, item.WorldPosition));
+                    if (alpha <= 0f) { continue; }
+
                     if (settings.LineOfSightOnly && !HasLineOfSight(character, item)) { continue; }
 
                     Color color = Color.Lerp(RepairColor, CriticalColor, severity);
                     GUI.DrawIndicator(spriteBatch, position, camera, 0f, sprite, color,
-                        createOffset: showOffscreen, scaleMultiplier: 0.75f, overrideAlpha: 0.9f);
+                        createOffset: showOffscreen, scaleMultiplier: 0.75f, overrideAlpha: alpha);
                 }
             }
             catch (Exception ex)
@@ -96,9 +106,44 @@ namespace MoreInfoRepair
             }
         }
 
+        private static float GetMarkerAlpha(float distance)
+        {
+            // CharacterHUD keeps full opacity for the first half of the repair marker range.
+            return MarkerAlpha * Math.Clamp(2f * (MarkerMaxDistance - distance) / MarkerMaxDistance, 0f, 1f);
+        }
+
+        private bool CanDrawAtCharacterPosition(Character character, Submarine submarine)
+        {
+            if (!settings.OnlyOnSubmarine)
+            {
+                insideCharacter = null;
+                insideSubmarine = null;
+                return true;
+            }
+
+            // The physics attachment can outlast the character's presence in a room near an exit.
+            if (submarine == null || Hull.FindHull(character.WorldPosition, character.CurrentHull)?.Submarine != submarine)
+            {
+                insideCharacter = null;
+                insideSubmarine = null;
+                return false;
+            }
+
+            double now = Timing.TotalTime;
+            if (insideCharacter != character || insideSubmarine != submarine)
+            {
+                insideCharacter = character;
+                insideSubmarine = submarine;
+                showInsideAfter = now + InsideConfirmationSeconds;
+            }
+            return now >= showInsideAfter;
+        }
+
         public void Reset()
         {
             devices.Clear();
+            insideCharacter = null;
+            insideSubmarine = null;
             visibility.Clear();
             visibilityObserver = null;
             observerSubmarine = null;

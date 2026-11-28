@@ -5,12 +5,12 @@
   <MoreInfoRepair.Hud.Disabled>Мод выключен</MoreInfoRepair.Hud.Disabled>
   <MoreInfoRepair.Hud.Hotkey>Временно</MoreInfoRepair.Hud.Hotkey>
   <MoreInfoRepair.Hud.Move>Перетащите</MoreInfoRepair.Hud.Move>
-  <MoreInfoRepair.Hud.ToggleTip>Переключить метки ремонта. Удерживайте назначенную клавишу, чтобы показать их временно.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.ToggleTip>Переключить метки ремонта.</MoreInfoRepair.Hud.ToggleTip>
   <MoreInfoRepair.Hud.SettingsTip>Настройки меток ремонта</MoreInfoRepair.Hud.SettingsTip>
   <MoreInfoRepair.Hud.MoveTip>Перетащите кнопку меток ремонта. Для отмены нажмите Esc или правую кнопку мыши.</MoreInfoRepair.Hud.MoveTip>
   <MoreInfoRepair.Panel.Title>Метки ремонта</MoreInfoRepair.Panel.Title>
-  <MoreInfoRepair.Panel.Enable>Включить мод</MoreInfoRepair.Panel.Enable>
-  <MoreInfoRepair.Panel.EnableTip>Включить метки ремонта и горячую клавишу.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.Enable>Режим по клавише</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Показывать индикаторы только при удержании назначенной клавиши.</MoreInfoRepair.Panel.EnableTip>
   <MoreInfoRepair.Panel.LineOfSight>В прямой видимости</MoreInfoRepair.Panel.LineOfSight>
   <MoreInfoRepair.Panel.LineOfSightTip>Показывать метку, если между персонажем и устройством нет препятствий.</MoreInfoRepair.Panel.LineOfSightTip>
   <MoreInfoRepair.Panel.OnlySub>Только на подлодке</MoreInfoRepair.Panel.OnlySub>

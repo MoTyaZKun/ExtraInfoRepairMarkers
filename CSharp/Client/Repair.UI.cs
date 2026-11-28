@@ -18,17 +18,17 @@ namespace MoreInfoRepair
         private const float ToolbarButtonOpacity = 0.72f;
         private const float PanelButtonOpacity = 0.9f;
 
-        private static readonly Color ToolbarSurface = new Color(19, 29, 37, 130);
-        private static readonly Color PanelSurface = new Color(19, 29, 37, 194);
-        private static readonly Color RowColor = new Color(30, 45, 54, 112);
-        private static readonly Color Border = new Color(72, 98, 111);
-        private static readonly Color Ink = new Color(231, 239, 239);
-        private static readonly Color MutedInk = new Color(164, 181, 187);
-        private static readonly Color Accent = new Color(124, 228, 202);
-        private static readonly Color Highlight = new Color(255, 208, 122);
+        private static readonly Color ToolbarSurface = new Color(12, 18, 16, 242);
+        private static readonly Color PanelSurface = new Color(1, 2, 1, 242);
+        private static readonly Color RowColor = new Color(31, 43, 35, 144);
+        private static readonly Color Border = new Color(54, 72, 60);
+        private static readonly Color Ink = new Color(228, 215, 169);
+        private static readonly Color MutedInk = new Color(154, 167, 152);
+        private static readonly Color Accent = new Color(171, 192, 161);
+        private static readonly Color Highlight = new Color(238, 205, 135);
 
         private enum MoveMode { Off, Ready, Dragging }
-        private enum ToolbarState { Enabled, Hidden, Disabled, Hotkey, Move }
+        private enum ToolbarState { Enabled, Hidden, HotkeyReady, Hotkey, Move }
 
         private readonly RepairInfoSettings settings;
         private GUIFrame toolbar;
@@ -54,7 +54,7 @@ namespace MoreInfoRepair
         }
 
         public bool ShouldDrawMarkers =>
-            settings.Enabled && CanUseHud && (settings.MarkersVisible || IsShowKeyHeld);
+            CanUseHud && (settings.HotkeyMode ? IsShowKeyHeld : settings.MarkersVisible);
 
         private static bool CanUseHud => !GUI.DisableHUD && !GUI.InputBlockingMenuOpen;
         private GUIFont BodyFont => compactFont ?? GUIStyle.SmallFont;
@@ -186,7 +186,7 @@ namespace MoreInfoRepair
             markerButton.OnButtonDown = () => markerButtonPressed = moveMode == MoveMode.Off;
             markerButton.OnClicked = (_, _) =>
             {
-                if (!markerButtonPressed || !settings.Enabled || moveMode != MoveMode.Off) { return false; }
+                if (!markerButtonPressed || moveMode != MoveMode.Off || settings.HotkeyMode) { return false; }
                 markerButtonPressed = false;
                 settings.MarkersVisible = !settings.MarkersVisible;
                 settings.Save();
@@ -211,22 +211,25 @@ namespace MoreInfoRepair
         {
             ToolbarState state = ToolbarState.Hidden;
             if (moveMode != MoveMode.Off) { state = ToolbarState.Move; }
-            else if (!settings.Enabled) { state = ToolbarState.Disabled; }
+            else if (settings.HotkeyMode) { state = IsShowKeyHeld ? ToolbarState.Hotkey : ToolbarState.HotkeyReady; }
             else if (settings.MarkersVisible) { state = ToolbarState.Enabled; }
-            else if (IsShowKeyHeld) { state = ToolbarState.Hotkey; }
 
             if (state == toolbarState) { return; }
 
             toolbarState = state;
-            markerButton.Text = Text("Hud." + state);
-            markerButton.ToolTip = state == ToolbarState.Move ? Text("Hud.MoveTip") : Text("Hud.ToggleTip");
+            markerButton.Text = state == ToolbarState.HotkeyReady ? Text("Panel.Enable") : Text("Hud." + state);
+            markerButton.ToolTip = state switch
+            {
+                ToolbarState.Move => Text("Hud.MoveTip"),
+                ToolbarState.HotkeyReady or ToolbarState.Hotkey => Text("Panel.EnableTip"),
+                _ => Text("Hud.ToggleTip")
+            };
             markerButton.TextColor = state switch
             {
                 ToolbarState.Enabled => Accent,
                 ToolbarState.Hotkey or ToolbarState.Move => Highlight,
                 _ => MutedInk
             };
-            markerButton.Enabled = state != ToolbarState.Disabled;
         }
 
         private void OpenPanel()
@@ -244,7 +247,7 @@ namespace MoreInfoRepair
             close.ToolTip = TextManager.Get("Close");
             close.OnClicked = (_, _) => { ClosePanel(); return true; };
 
-            AddToggle(30, "Panel.Enable", settings.Enabled, value => settings.Enabled = value);
+            AddToggle(30, "Panel.Enable", settings.HotkeyMode, value => settings.HotkeyMode = value);
             AddToggle(58, "Panel.LineOfSight", settings.LineOfSightOnly, value => settings.LineOfSightOnly = value);
             AddToggle(86, "Panel.OnlySub", settings.OnlyOnSubmarine, value => settings.OnlyOnSubmarine = value);
             AddToggle(114, "Panel.Offscreen", settings.ShowOffscreenMarkers, value => settings.ShowOffscreenMarkers = value);

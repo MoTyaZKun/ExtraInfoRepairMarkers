@@ -5,12 +5,12 @@
   <MoreInfoRepair.Hud.Disabled>Mod disabled</MoreInfoRepair.Hud.Disabled>
   <MoreInfoRepair.Hud.Hotkey>Temporary</MoreInfoRepair.Hud.Hotkey>
   <MoreInfoRepair.Hud.Move>Drag to move</MoreInfoRepair.Hud.Move>
-  <MoreInfoRepair.Hud.ToggleTip>Toggle repair markers. Hold the configured key to show them temporarily.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.ToggleTip>Toggle repair markers.</MoreInfoRepair.Hud.ToggleTip>
   <MoreInfoRepair.Hud.SettingsTip>Repair marker settings</MoreInfoRepair.Hud.SettingsTip>
   <MoreInfoRepair.Hud.MoveTip>Drag the repair marker button. Right-click or press Esc to cancel.</MoreInfoRepair.Hud.MoveTip>
   <MoreInfoRepair.Panel.Title>Repair markers</MoreInfoRepair.Panel.Title>
-  <MoreInfoRepair.Panel.Enable>Enable repair mod</MoreInfoRepair.Panel.Enable>
-  <MoreInfoRepair.Panel.EnableTip>Enable the marker overlay and its hotkey.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.Enable>Hotkey mode</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Show indicators only while the assigned key is held.</MoreInfoRepair.Panel.EnableTip>
   <MoreInfoRepair.Panel.LineOfSight>Require line of sight</MoreInfoRepair.Panel.LineOfSight>
   <MoreInfoRepair.Panel.LineOfSightTip>Show a marker only when your character has a clear line of sight to the device.</MoreInfoRepair.Panel.LineOfSightTip>
   <MoreInfoRepair.Panel.OnlySub>Only while on a submarine</MoreInfoRepair.Panel.OnlySub>
