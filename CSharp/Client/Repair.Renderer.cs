@@ -16,6 +16,9 @@ namespace MoreInfoRepair
         private const double InsideConfirmationSeconds = 0.15;
         private const float MarkerMaxDistance = 1000f;
         private const float MarkerAlpha = 0.9f;
+        private const float CursorFadeInnerDistance = 100f;
+        private const float CursorFadeRange = 100f;
+        private const float MinimumCursorOpacity = 0.3f;
         private static readonly Color RepairColor = new Color(255, 207, 94);
         private static readonly Color CriticalColor = new Color(255, 92, 78);
 
@@ -70,6 +73,7 @@ namespace MoreInfoRepair
                 }
                 bool showOffscreen = settings.ShowOffscreenMarkers;
                 Vector2 observerPosition = character.WorldPosition;
+                Vector2 cursorPosition = camera.ScreenToWorld(PlayerInput.MousePosition);
                 Rectangle viewport = new Rectangle(0, 0, GameMain.GraphicsWidth, GameMain.GraphicsHeight);
 
                 foreach (Item item in devices)
@@ -91,6 +95,7 @@ namespace MoreInfoRepair
 
                     if (settings.LineOfSightOnly && !HasLineOfSight(character, item)) { continue; }
 
+                    alpha *= GetCursorOpacity(Vector2.Distance(cursorPosition, position));
                     Color color = Color.Lerp(RepairColor, CriticalColor, severity);
                     GUI.DrawIndicator(spriteBatch, position, camera, 0f, sprite, color,
                         createOffset: showOffscreen, scaleMultiplier: 0.75f, overrideAlpha: alpha);
@@ -111,6 +116,10 @@ namespace MoreInfoRepair
             // CharacterHUD keeps full opacity for the first half of the repair marker range.
             return MarkerAlpha * Math.Clamp(2f * (MarkerMaxDistance - distance) / MarkerMaxDistance, 0f, 1f);
         }
+
+        private static float GetCursorOpacity(float distance) =>
+            MathHelper.Lerp(MinimumCursorOpacity, 1f,
+                Math.Clamp((distance - CursorFadeInnerDistance) / CursorFadeRange, 0f, 1f));
 
         private bool CanDrawAtCharacterPosition(Character character, Submarine submarine)
         {
