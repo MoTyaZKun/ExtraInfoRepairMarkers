@@ -15,6 +15,6 @@ Poprzednia nazwa to **More Info Repair**.
 
 1. Zainstaluj [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) i ustaw opcję `Are C# mods allowed` na `Enabled`.
 2. Zasubskrybuj mod w Warsztacie Steam lub skopiuj `CSharp`, `Localization`, `filelist.xml` i `ModConfig.xml` z tego repozytorium do `Barotrauma/LocalMods/More Info Repair`.
-3. Włącz More Info Repair na liście modów w grze.
+3. Włącz Extra Info: Repair Markers na liście modów w grze.
 
 [Warsztat Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)

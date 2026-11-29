@@ -15,6 +15,6 @@
 
 1. Установите [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234) и установите для параметра `Are C# mods allowed` значение `Enabled`.
 2. Подпишитесь на мод в Мастерской Steam или скопируйте `CSharp`, `Localization`, `filelist.xml`, `ModConfig.xml` из этого репозитория в папку `Barotrauma/LocalMods/More Info Repair`.
-3. Включите More Info Repair в списке модов игры.
+3. Включите Extra Info: Repair Markers в списке модов игры.
 
 [Мастерская Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)

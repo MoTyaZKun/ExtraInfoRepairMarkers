@@ -15,6 +15,6 @@
 
 1. 安装 [LuaCsForBarotrauma](https://steamcommunity.com/sharedfiles/filedetails/?id=2559634234)，并在其设置中将 `Are C# mods allowed` 设为 `Enabled`。
 2. 在 Steam 创意工坊订阅模组，或将本仓库中的 `CSharp`、`Localization`、`filelist.xml` 和 `ModConfig.xml` 复制到 `Barotrauma/LocalMods/More Info Repair`。
-3. 在游戏的模组列表中启用 More Info Repair。
+3. 在游戏的模组列表中启用 Extra Info: Repair Markers。
 
 [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
