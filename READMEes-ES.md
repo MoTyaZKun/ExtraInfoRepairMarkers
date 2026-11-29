@@ -1,8 +1,10 @@
-# More Info Repair
+# Extra Info: Repair Markers
 
 [English](README.md) · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · **Español (España)** · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
 
-More Info Repair es un mod de cliente para Barotrauma que señala los equipos dañados con iconos de engranaje. Las flechas del borde de la pantalla indican dónde están los equipos dañados que quedan fuera de pantalla.
+Anteriormente conocido como **More Info Repair**.
+
+**Extra Info: Repair Markers** es un mod de cliente para Barotrauma que señala los equipos dañados con iconos de engranaje. Las flechas del borde de la pantalla indican dónde están los equipos dañados que quedan fuera de pantalla.
 
 - Los marcadores fuera de pantalla y el requisito de línea de visión están activados por defecto. Puedes cambiar ambos en los ajustes del mod. El cristal transparente no oculta los marcadores del mod.
 - Usa el botón del HUD para activar o desactivar los marcadores del mod. En el modo por tecla, solo aparecen mientras mantienes pulsada la tecla asignada (Alt izquierdo por defecto). Al desactivar los marcadores del mod, el juego muestra sus marcadores de reparación habituales. Selecciona «Tecla asignada» en los ajustes para reasignarla.
@@ -15,4 +17,4 @@ More Info Repair es un mod de cliente para Barotrauma que señala los equipos da
 2. Suscríbete al mod en Steam Workshop o copia `CSharp`, `Localization`, `filelist.xml` y `ModConfig.xml` de este repositorio a `Barotrauma/LocalMods/More Info Repair`.
 3. Activa More Info Repair en la lista de mods del juego.
 
-[More Info Repair en Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)

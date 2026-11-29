@@ -1,8 +1,10 @@
-# More Info Repair
+# Extra Info: Repair Markers
 
 **English** · [Русский](READMEru.md) · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
 
-More Info Repair is a client-side Barotrauma mod that marks damaged equipment with gear icons. Arrows at the edge of the screen point toward damaged devices outside the view.
+Formerly known as **More Info Repair**.
+
+**Extra Info: Repair Markers** is a client-side Barotrauma mod that marks damaged equipment with gear icons. Arrows at the edge of the screen point toward damaged devices outside the view.
 
 - Off-screen markers and the line-of-sight requirement are enabled by default. You can change both in the mod settings. Transparent glass does not block the mod's markers.
 - Use the HUD button to toggle the overlay. In Hotkey mode, mod markers appear only while you hold the assigned key (Left Alt by default). When the overlay is inactive, the game shows its standard repair markers. Select **Hotkey** in the settings to rebind it.
@@ -15,4 +17,4 @@ More Info Repair is a client-side Barotrauma mod that marks damaged equipment wi
 2. Subscribe on Steam Workshop, or copy `CSharp`, `Localization`, `filelist.xml`, `ModConfig.xml` from this repository into `Barotrauma/LocalMods/More Info Repair`.
 3. Enable More Info Repair in the game's mod list.
 
-[More Info Repair on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)

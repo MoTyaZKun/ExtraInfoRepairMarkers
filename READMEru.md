@@ -1,8 +1,10 @@
-# More Info Repair
+# Extra Info: Repair Markers
 
 [English](README.md) · **Русский** · [简体中文](READMEzh-CN.md) · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
 
-More Info Repair — клиентский мод для Barotrauma. Он отмечает повреждённое оборудование шестерёнками. Стрелки у края экрана указывают на устройства за кадром.
+Прежнее название — **More Info Repair**.
+
+**Extra Info: Repair Markers** — клиентский мод для Barotrauma. Он отмечает повреждённое оборудование шестерёнками. Стрелки у края экрана указывают на устройства за кадром.
 
 - Метки за краем экрана и требование прямой видимости включены по умолчанию. Обе настройки можно изменить в моде. Прозрачное стекло не скрывает метки мода.
 - Кнопка на HUD переключает оверлей. В режиме по клавише метки мода видны только при удержании назначенной клавиши (по умолчанию левый Alt). Когда оверлей выключен, игра показывает штатные метки ремонта. Чтобы переназначить её, нажмите «Клавиша» в настройках.
@@ -15,4 +17,4 @@ More Info Repair — клиентский мод для Barotrauma. Он отм�
 2. Подпишитесь на мод в Мастерской Steam или скопируйте `CSharp`, `Localization`, `filelist.xml`, `ModConfig.xml` из этого репозитория в папку `Barotrauma/LocalMods/More Info Repair`.
 3. Включите More Info Repair в списке модов игры.
 
-[More Info Repair в Мастерской Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
+[Мастерская Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)

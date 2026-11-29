@@ -1,8 +1,10 @@
-# More Info Repair
+# Extra Info: Repair Markers
 
 [English](README.md) · [Русский](READMEru.md) · **简体中文** · [Español (España)](READMEes-ES.md) · [Español (Latinoamérica)](READMEes-419.md) · [Português (Brasil)](READMEpt-BR.md) · [Polski](READMEpl.md)
 
-More Info Repair 是 Barotrauma 的客户端模组，用齿轮图标标记受损设备。屏幕边缘的箭头指向画面外的受损设备。
+原名 **More Info Repair**。
+
+**Extra Info: Repair Markers** 是 Barotrauma 的客户端模组，用齿轮图标标记受损设备。屏幕边缘的箭头指向画面外的受损设备。
 
 - 屏幕外标记和视线限制默认开启，可以在模组设置中调整。透明玻璃不会遮挡模组标记。
 - 点击 HUD 按钮可切换模组标记。启用快捷键模式时，仅在按住所设快捷键（默认为左 Alt）时显示模组标记。模组标记关闭时，游戏会显示原版维修标记。可在设置中点击「快捷键」重新绑定。
@@ -15,4 +17,4 @@ More Info Repair 是 Barotrauma 的客户端模组，用齿轮图标标记受损
 2. 在 Steam 创意工坊订阅模组，或将本仓库中的 `CSharp`、`Localization`、`filelist.xml` 和 `ModConfig.xml` 复制到 `Barotrauma/LocalMods/More Info Repair`。
 3. 在游戏的模组列表中启用 More Info Repair。
 
-[Steam 创意工坊上的 More Info Repair](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
+[Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3755568522)
