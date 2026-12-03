@@ -1,12 +1,13 @@
 using System;
 using System.Xml.Linq;
 using Barotrauma;
+using Barotrauma.LuaCs.Data;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 
 namespace MoreInfoRepair
 {
-    internal sealed class RepairInfoUI : IDisposable
+    internal sealed partial class RepairInfoUI : IDisposable
     {
         private const int ToolbarWidth = 132;
         private const int ToolbarHeight = 26;
@@ -24,6 +25,8 @@ namespace MoreInfoRepair
         private static readonly Color Border = new Color(54, 72, 60);
         private static readonly Color Ink = new Color(228, 215, 169);
         private static readonly Color MutedInk = new Color(154, 167, 152);
+        private static readonly Color EnabledInk = new Color(119, 222, 130);
+        private static readonly Color HiddenInk = new Color(249, 118, 118);
         private static readonly Color Accent = new Color(171, 192, 161);
         private static readonly Color Highlight = new Color(238, 205, 135);
 
@@ -31,6 +34,8 @@ namespace MoreInfoRepair
         private enum ToolbarState { Enabled, Hidden, HotkeyReady, Hotkey, Move }
 
         private readonly RepairInfoSettings settings;
+        private readonly ISettingBase<string> hudButtonStyle;
+        private bool legacyButton;
         private GUIFrame toolbar;
         private GUIFrame panel;
         private GUIButton markerButton;
@@ -48,9 +53,10 @@ namespace MoreInfoRepair
         private float scale;
         private double escapeHandledAt = double.NaN;
 
-        public RepairInfoUI(RepairInfoSettings settings)
+        public RepairInfoUI(RepairInfoSettings settings, ISettingBase<string> hudButtonStyle)
         {
             this.settings = settings;
+            this.hudButtonStyle = hudButtonStyle;
         }
 
         public bool ShouldDrawMarkers =>
@@ -82,15 +88,20 @@ namespace MoreInfoRepair
             float nextTextScale = GameSettings.CurrentConfig.Graphics.TextScale;
             float compactSize = GUIStyle.SmallFont.Size * CompactFontRatio / Math.Max(0.01f, nextTextScale);
             int nextFontBaseSize = Math.Max(8, (int)Math.Round(Math.Min(compactSize, 12f * nextScale)));
+            bool nextLegacyButton = hudButtonStyle?.Value == "Legacy";
 
             if (toolbar == null || toolbar.RectTransform.Parent != canvas || Math.Abs(scale - nextScale) > 0.01f ||
-                compactFontBaseSize != nextFontBaseSize || gameTextScale != nextTextScale)
+                compactFontBaseSize != nextFontBaseSize || gameTextScale != nextTextScale ||
+                legacyButton != nextLegacyButton ||
+                (nextLegacyButton && legacyLabelLanguage != GameSettings.CurrentConfig.Language))
             {
                 bool restorePanel = panel != null;
                 Dispose();
                 scale = nextScale;
                 compactFontBaseSize = nextFontBaseSize;
                 gameTextScale = nextTextScale;
+                legacyButton = nextLegacyButton;
+                legacyLabelLanguage = GameSettings.CurrentConfig.Language;
                 compactFont = CreateCompactFont(nextFontBaseSize);
                 BuildToolbar(canvas);
                 if (restorePanel) { OpenPanel(); }
@@ -141,6 +152,7 @@ namespace MoreInfoRepair
                 compactFont.Prefabs.Remove(prefab);
             }
             compactFont = null;
+            DisposeLegacyLabelFonts();
             markerButton = null;
             toolbarState = null;
             moveMode = MoveMode.Off;
@@ -174,14 +186,7 @@ namespace MoreInfoRepair
 
         private void BuildToolbar(RectTransform canvas)
         {
-            toolbar = new GUIFrame(new RectTransform(Size(ToolbarWidth, ToolbarHeight), canvas, isFixedSize: true),
-                style: null, color: ToolbarSurface)
-            {
-                OutlineColor = Border,
-                OutlineThickness = 1f
-            };
-
-            markerButton = Button(toolbar.RectTransform, 2, 2, 102, 22, LocalizedString.EmptyString, ToolbarButtonOpacity);
+            GUIButton gear = legacyButton ? BuildLegacyToolbar(canvas) : BuildModernToolbar(canvas);
             markerButton.ToolTip = Text("Hud.ToggleTip");
             markerButton.OnButtonDown = () => markerButtonPressed = moveMode == MoveMode.Off;
             markerButton.OnClicked = (_, _) =>
@@ -194,10 +199,7 @@ namespace MoreInfoRepair
                 return true;
             };
 
-            GUIButton gear = Button(toolbar.RectTransform, 108, 2, 22, 22, LocalizedString.EmptyString, ToolbarButtonOpacity);
             gear.ToolTip = Text("Hud.SettingsTip");
-            new GUIImage(new RectTransform(new Vector2(0.6f), gear.RectTransform, Anchor.Center),
-                style: "GUIButtonSettings", scaleToFit: true) { CanBeFocused = false };
             gear.OnClicked = (_, _) =>
             {
                 if (moveMode != MoveMode.Off) { moveMode = MoveMode.Off; }
@@ -205,6 +207,21 @@ namespace MoreInfoRepair
                 else { ClosePanel(); }
                 return true;
             };
+        }
+
+        private GUIButton BuildModernToolbar(RectTransform canvas)
+        {
+            toolbar = new GUIFrame(new RectTransform(Size(ToolbarWidth, ToolbarHeight), canvas, isFixedSize: true),
+                style: null, color: ToolbarSurface)
+            {
+                OutlineColor = Border,
+                OutlineThickness = 1f
+            };
+            markerButton = Button(toolbar.RectTransform, 2, 2, 102, 22, LocalizedString.EmptyString, ToolbarButtonOpacity);
+            GUIButton gear = Button(toolbar.RectTransform, 108, 2, 22, 22, LocalizedString.EmptyString, ToolbarButtonOpacity);
+            new GUIImage(new RectTransform(new Vector2(0.6f), gear.RectTransform, Anchor.Center),
+                style: "GUIButtonSettings", scaleToFit: true) { CanBeFocused = false };
+            return gear;
         }
 
         private void RefreshToolbar()
@@ -217,19 +234,37 @@ namespace MoreInfoRepair
             if (state == toolbarState) { return; }
 
             toolbarState = state;
-            markerButton.Text = state == ToolbarState.HotkeyReady ? Text("Panel.Enable") : Text("Hud." + state);
+            LocalizedString label = state switch
+            {
+                ToolbarState.HotkeyReady => Text("Panel.Enable"),
+                ToolbarState.Enabled when legacyButton => Text("Legacy.Enabled"),
+                ToolbarState.Hidden when legacyButton => Text("Legacy.Hidden"),
+                _ => Text("Hud." + state)
+            };
             markerButton.ToolTip = state switch
             {
                 ToolbarState.Move => Text("Hud.MoveTip"),
                 ToolbarState.HotkeyReady or ToolbarState.Hotkey => Text("Panel.EnableTip"),
                 _ => Text("Hud.ToggleTip")
             };
-            markerButton.TextColor = state switch
+            if (legacyButton)
             {
-                ToolbarState.Enabled => Accent,
+                SetLegacyLabel(label);
+                ApplyLegacyButtonColors(state);
+                return;
+            }
+
+            markerButton.Text = label;
+            Color textColor = state switch
+            {
+                ToolbarState.Enabled => EnabledInk,
+                ToolbarState.Hidden => HiddenInk,
                 ToolbarState.Hotkey or ToolbarState.Move => Highlight,
                 _ => MutedInk
             };
+            markerButton.TextColor = textColor;
+            markerButton.HoverTextColor = textColor;
+            markerButton.SelectedTextColor = textColor;
         }
 
         private void OpenPanel()
@@ -301,7 +336,7 @@ namespace MoreInfoRepair
                 TextColor = Ink,
                 ToolTip = Text(tag + "Tip")
             };
-            // The stock checkbox style supplies its own height. Fit it back into the settings row.
+            // Fit the stock checkbox into the compact settings row.
             tick.Box.RectTransform.MinSize = Point.Zero;
             tick.Box.RectTransform.MaxSize = new Point(size.Y, size.Y);
             transform.MinSize = Point.Zero;

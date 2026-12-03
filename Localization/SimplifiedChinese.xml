@@ -22,4 +22,9 @@
   <MoreInfoRepair.Panel.PressKey>请按一个键…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>移动工具栏</MoreInfoRepair.Panel.Move>
   <MoreInfoRepair.Panel.Reset>重置位置</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>HUD 按钮样式</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>新版</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>旧版 (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>维修: 开启</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>维修: 关闭</MoreInfoRepair.Legacy.Hidden>
 </infotexts>

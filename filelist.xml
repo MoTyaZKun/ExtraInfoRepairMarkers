@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="Extra Info: Repair Markers" altnames="More Info Repair" modversion="0.7.2" corepackage="False" steamworkshopid="3755568522" gameversion="1.15.33.2" AccentColor="{R:255 G:255 B:255 A:255}">
+<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Extra Info Repair Markers" modversion="0.8.0" corepackage="False" steamworkshopid="3755568522" gameversion="1.15.33.2" altnames="More Info Repair" AccentColor="{R:255 G:255 B:255 A:255}">
   <Other file="%ModDir%/ModConfig.xml" />
   <Text file="%ModDir%/Localization/English.xml" />
   <Text file="%ModDir%/Localization/Russian.xml" />

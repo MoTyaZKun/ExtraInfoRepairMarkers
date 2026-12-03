@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModConfig>
-  <Assembly Name="MoreInfoRepairClient" FriendlyName="Extra Info: Repair Markers"
+  <Config File="%ModDir%/Config/VisualStyles.xml" Target="Client" />
+  <Assembly Name="MoreInfoRepairClient" FriendlyName="Extra Info Repair Markers"
             Folder="%ModDir%/CSharp/Client" Target="Client" IsScript="true" />
 </ModConfig>

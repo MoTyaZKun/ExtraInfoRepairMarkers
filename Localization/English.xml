@@ -22,4 +22,9 @@
   <MoreInfoRepair.Panel.PressKey>Press a key…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>Move toolbar</MoreInfoRepair.Panel.Move>
   <MoreInfoRepair.Panel.Reset>Reset position</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>HUD button style</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>New</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Old (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Repair: ON</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Repair: OFF</MoreInfoRepair.Legacy.Hidden>
 </infotexts>

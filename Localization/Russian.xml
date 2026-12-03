@@ -22,4 +22,9 @@
   <MoreInfoRepair.Panel.PressKey>Нажмите клавишу…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>Переместить</MoreInfoRepair.Panel.Move>
   <MoreInfoRepair.Panel.Reset>Сброс позиции</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>Стиль кнопки HUD</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Новый</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Старый (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Repair: ВКЛ</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Repair: ВЫКЛ</MoreInfoRepair.Legacy.Hidden>
 </infotexts>

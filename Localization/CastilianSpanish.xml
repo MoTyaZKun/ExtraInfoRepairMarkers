@@ -22,4 +22,9 @@
   <MoreInfoRepair.Panel.PressKey>Pulsa una tecla…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>Mover barra</MoreInfoRepair.Panel.Move>
   <MoreInfoRepair.Panel.Reset>Restaurar posición</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>Estilo del botón del HUD</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Nuevo</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Antiguo (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Reparación: Sí</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Reparación: No</MoreInfoRepair.Legacy.Hidden>
 </infotexts>

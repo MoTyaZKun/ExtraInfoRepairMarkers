@@ -4,6 +4,7 @@ using System.Reflection;
 using System.Reflection.Emit;
 using Barotrauma;
 using Barotrauma.LuaCs;
+using Barotrauma.LuaCs.Data;
 using HarmonyLib;
 using Microsoft.Xna.Framework.Graphics;
 
@@ -17,6 +18,9 @@ namespace MoreInfoRepair
         private RepairInfoUI ui;
         private RepairInfoRenderer renderer;
 
+        public IConfigService ConfigService { get; set; }
+        public IPluginManagementService PluginService { get; set; }
+
         public void PreInitPatching() { }
 
         public void Initialize() { }
@@ -26,7 +30,13 @@ namespace MoreInfoRepair
             if (active != null) { return; }
 
             RepairInfoSettings settings = RepairInfoSettings.Load();
-            ui = new RepairInfoUI(settings);
+            ISettingBase<string> hudButtonStyle = null;
+            if (ConfigService != null && PluginService != null &&
+                PluginService.TryGetPackageForPlugin<RepairInfoPlugin>(out ContentPackage package))
+            {
+                ConfigService.TryGetConfig(package, "HudButtonStyle", out hudButtonStyle);
+            }
+            ui = new RepairInfoUI(settings, hudButtonStyle);
             renderer = new RepairInfoRenderer(settings);
             harmony = new Harmony("moreinforepair.repairinfo");
 

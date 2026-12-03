@@ -22,4 +22,9 @@
   <MoreInfoRepair.Panel.PressKey>Naciśnij klawisz…</MoreInfoRepair.Panel.PressKey>
   <MoreInfoRepair.Panel.Move>Przenieś pasek</MoreInfoRepair.Panel.Move>
   <MoreInfoRepair.Panel.Reset>Resetuj pozycję</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>Styl przycisku HUD</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Nowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Stary (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Naprawa: wł.</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Naprawa: wył.</MoreInfoRepair.Legacy.Hidden>
 </infotexts>
